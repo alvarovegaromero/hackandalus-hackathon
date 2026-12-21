@@ -71,8 +71,8 @@ permission to bypass branch protection.
 
 ## Coding agents and navigation
 
-Codex uses AGENTS.md, Claude uses CLAUDE.md, and the other editor instructions
-reference PROJECT.md. Shared rules apply regardless of the selected model.
+Codex and Claude Code use AGENTS.md, and the other editor instructions reference
+PROJECT.md. Shared rules apply regardless of the selected model.
 Coordinate edits to avoid overwriting another contributor's work. Keep personal
 model preferences and tool credentials out of Git.
 

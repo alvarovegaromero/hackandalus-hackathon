@@ -128,7 +128,7 @@ module-specific docs or use the sketch as the target architecture.
 
 - Read this file and `CHALLENGE.md` before designing or implementing features.
 - Check `git status -s` and the current branch; preserve existing user changes.
-- Read any nested `AGENTS.md` / `CLAUDE.md` / `GEMINI.md` before editing that
+- Read any nested `AGENTS.md` / `GEMINI.md` before editing that
   directory.
 - After installing development dependencies, run `npm run index:build` if
   `graft/` is missing. Use `npm run index:map` or
@@ -144,7 +144,6 @@ module-specific docs or use the sketch as the target architecture.
 - `TASKS.md`: completed scaffolding checklist and deferred implementation tasks.
 - `PROJECT.md`: authoritative project context and shared development instructions.
 - `AGENTS.md`: entry point directing all coding agents to this file.
-- `CLAUDE.md`: imports these instructions and adds Claude-specific notes.
 - `.claude/settings.json`: shared Claude Code permissions.
 - `GEMINI.md`: imports these instructions for Gemini CLI.
 - `.agents/rules/project.md`: always-on Antigravity rule referencing this file.
@@ -473,7 +472,7 @@ Graft remains the required tool for navigating this repository.
 
 - The team uses Codex, Claude Code, Cursor, Gemini, Antigravity and other models.
   All tools follow this same file; rules do not depend on the model/provider.
-- `AGENTS.md` is the generic entry point. `CLAUDE.md`, `GEMINI.md`, and editor
+- `AGENTS.md` is the generic entry point. `GEMINI.md` and editor
   rule files reference this document rather than copying shared policy.
 - Next.js agent-rule generation is disabled with `agentRules: false` in
   `next.config.ts` so starting development does not rewrite `AGENTS.md`.
@@ -522,7 +521,7 @@ Individual accounts and roles remain deferred. Never put server credentials in c
   Keep this file aligned with the actual code and runnable commands.
 - Docs are self-updating: as each PR lands, update the docs to match the new
   reality in the same PR. When a change alters behavior, structure, status, or
-  commands, refresh `PROJECT.md`, `AGENTS.md`, `CLAUDE.md`, `README.md`,
+  commands, refresh `PROJECT.md`, `AGENTS.md`, `README.md`,
   `TASKS.md`, and the relevant files under `docs/`, and **delete guidance that
   no longer applies** (move completed items out of "deferred", drop stubs and
   one-off exceptions once implemented, remove "not yet connected" caveats that

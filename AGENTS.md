@@ -45,3 +45,11 @@ English-language rule for its label, and keep the digital-twin docs and tests in
 The served dashboard is the functional hackathon prototype used for the demo.
 Preserve its working behavior. See docs/architecture.md for the current runtime
 and docs/README.md for implementation references.
+
+## Tool-specific notes
+
+- Claude Code reads this file directly; there is no `CLAUDE.md`. Do not create a
+  `CLAUDE.local.md`: by default it makes Claude Code skip `AGENTS.md`.
+- `.claude/settings.json` holds the shared Claude Code permissions. It supplements
+  PROJECT.md and does not override its push and merge restrictions. Personal
+  overrides go in `.claude/settings.local.json`, which Git ignores.
